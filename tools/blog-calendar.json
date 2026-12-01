@@ -101,9 +101,13 @@
     "slug": "nuisibles-copropriete-qui-paye",
     "title": "Nuisibles en copropriété : qui doit payer et comment organiser un contrat d'entretien",
     "cardTitle": "Nuisibles en copropriété : qui paye et comment s'organiser",
+    "teaser": "Rats dans les caves, cafards qui circulent d'un appartement à l'autre, pigeons sur la toiture : qui doit payer le traitement en copropriété ? Parties communes, parties privatives et contrat d'entretien collectif.",
+    "readTime": "7 min de lecture",
+    "dateLabel": "1 décembre 2026",
     "tag": "Copropriétés & syndics",
     "service": "nuisibles-copropriete-syndic-chartres",
-    "status": "pending",
+    "status": "published",
+    "publishedAt": "2026-12-01",
     "brief": "Public cible : syndics et copropriétaires. Expliquer la distinction entre nuisibles dans les parties communes (local poubelles, caves, halls) relevant généralement de la charge collective, et nuisibles dans un logement privatif relevant de l'occupant, sans donner d'avis juridique tranché (renvoyer vers le règlement de copropriété et un conseil juridique pour les cas litigieux). Présenter l'intérêt d'un contrat d'entretien collectif avec passages réguliers pour éviter les réinfestations entre lots. CTA vers la prestation copropriétés & syndics."
   },
   {
@@ -132,5 +136,41 @@
     "service": "deratisation-rats-souris-chartres",
     "status": "pending",
     "brief": "Angle saisonnier, complémentaire des deux articles déjà publiés sur la dératisation (ne pas répéter leur contenu). Expliquer pourquoi le froid pousse les rongeurs à chercher un abri chauffé et une source de nourriture (combles, caves, garages), les points d'entrée typiques d'une maison à cette saison, et les mesures de prévention avant l'hiver (hermétisation, rangement du garde-manger, entretien du jardin). CTA vers la prestation dératisation."
+  },
+  {
+    "slug": "deratisation-rambouillet-pourquoi-rats-souris",
+    "title": "Dératisation à Rambouillet : pourquoi rats et souris s'y installent facilement",
+    "cardTitle": "Dératisation à Rambouillet : pourquoi les rongeurs s'y installent",
+    "tag": "Dératisation",
+    "service": "deratisation-rats-souris-chartres",
+    "status": "pending",
+    "brief": "Article local ciblant la commune de Rambouillet (Yvelines, 78), distinct des articles déjà publiés sur la dératisation (erreurs à éviter, prix, hiver). Expliquer pourquoi la configuration de Rambouillet (proximité de la forêt domaniale, zones pavillonnaires avec jardins, secteurs semi-ruraux en périphérie) favorise les intrusions de rats et souris dans les maisons et les jardins, les signes d'une présence de rongeurs à surveiller, et pourquoi une intervention professionnelle locale est plus efficace que des pièges grand public seuls. Lien vers la page ville Rambouillet et la prestation dératisation. Ne pas inventer de statistiques locales non vérifiées."
+  },
+  {
+    "slug": "cafards-blattes-dreux-immeubles-anciens",
+    "title": "Cafards à Dreux : pourquoi les immeubles anciens sont plus exposés",
+    "cardTitle": "Cafards à Dreux : pourquoi les immeubles anciens sont exposés",
+    "tag": "Cafards & blattes",
+    "service": "desinsectisation-cafards-blattes-chartres",
+    "status": "pending",
+    "brief": "Article local ciblant la commune de Dreux (Eure-et-Loir), distinct de l'article déjà publié sur les cafards en cuisine (pourquoi ils reviennent après un traitement grand public). Angle différent : expliquer pourquoi le bâti ancien (canalisations vétustes, caves communes, immeubles collectifs avec parties partagées) favorise la présence et la circulation des cafards entre logements dans certains quartiers de villes comme Dreux, les signes à repérer tôt, et l'intérêt d'un traitement coordonné à l'échelle de l'immeuble plutôt que logement par logement. Lien vers la page ville Dreux et la prestation cafards & blattes. Ne pas inventer de statistiques locales non vérifiées."
+  },
+  {
+    "slug": "guepes-frelons-prevention-printemps",
+    "title": "Nid de guêpes ou de frelons : pourquoi le printemps est le bon moment pour agir",
+    "cardTitle": "Guêpes & frelons : pourquoi agir en prévention au printemps",
+    "tag": "Guêpes & frelons",
+    "service": "nid-de-guepes-frelons-chartres",
+    "status": "pending",
+    "brief": "Angle préventif et saisonnier, complémentaire des deux articles déjà publiés sur les guêpes/frelons (que faire face à un nid actif, différencier les espèces) sans répéter leur contenu. Expliquer qu'au printemps, une reine fondatrice isolée commence seule un nid encore petit et plus facile à traiter qu'en plein été lorsque la colonie est nombreuse ; décrire les zones à surveiller dès le printemps (avant-toits, abris de jardin, volets, cabanons, haies) ; indiquer jusqu'à quel stade une vigilance à distance suffit et à partir de quand il faut appeler un professionnel plutôt qu'attendre l'été. Ne pas inventer de statistiques non vérifiées. CTA vers la prestation guêpes & frelons."
+  },
+  {
+    "slug": "desinfection-bureaux-commerces-nuisibles",
+    "title": "Désinfection après nuisibles : les spécificités pour bureaux et commerces",
+    "cardTitle": "Désinfection après nuisibles : bureaux et commerces",
+    "tag": "Désinfection",
+    "service": "desinfection-nettoyage-chartres",
+    "status": "pending",
+    "brief": "Public cible : entreprises non alimentaires (bureaux, commerces, entrepôts, locaux professionnels), à distinguer de l'article pending sur la désinfection après infestation en logement (angle domestique) et de l'article HACCP déjà publié (angle restauration/alimentaire). Expliquer les contraintes propres aux locaux professionnels après une infestation (rongeurs, cafards) : nécessité d'intervenir hors des horaires d'ouverture ou en dehors de la présence des équipes, discrétion vis-à-vis des clients et salariés, zones sensibles à traiter avec précaution (archives, stockage, zones d'accueil), et l'intérêt d'une désinfection complète en plus du simple nettoyage pour limiter les risques sanitaires et l'image de l'entreprise. CTA vers la prestation désinfection & nettoyage."
   }
 ]
