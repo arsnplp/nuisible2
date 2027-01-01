@@ -129,16 +129,20 @@
     "cardTitle": "Punaises de lit : les éviter après voyage ou déménagement",
     "tag": "Punaises de lit",
     "service": "punaises-de-lit-chartres",
-    "status": "pending",
+    "status": "skipped",
     "brief": "Angle préventif, complémentaire de l'article déjà publié sur la reconnaissance d'une infestation (ne pas répéter son contenu). Conseils concrets au retour d'un voyage (inspection des bagages, lavage à haute température, ne pas poser la valise sur le lit) et lors d'un déménagement ou de l'achat de meubles/literie d'occasion (inspection avant d'introduire un meuble dans le logement). CTA vers la prestation punaises de lit."
   },
   {
     "slug": "rats-souris-hiver-pourquoi-ils-entrent",
     "title": "Rats et souris en hiver : pourquoi les rongeurs cherchent à entrer chez vous",
     "cardTitle": "Pourquoi les rongeurs entrent chez vous en hiver",
+    "teaser": "Avec le froid, rats et souris délaissent jardins et champs pour se réfugier dans les maisons. Points d'entrée typiques, signes à repérer et gestes de prévention avant l'hiver.",
+    "readTime": "6 min de lecture",
+    "dateLabel": "1 janvier 2027",
     "tag": "Dératisation",
     "service": "deratisation-rats-souris-chartres",
-    "status": "pending",
+    "status": "published",
+    "publishedAt": "2027-01-01",
     "brief": "Angle saisonnier, complémentaire des deux articles déjà publiés sur la dératisation (ne pas répéter leur contenu). Expliquer pourquoi le froid pousse les rongeurs à chercher un abri chauffé et une source de nourriture (combles, caves, garages), les points d'entrée typiques d'une maison à cette saison, et les mesures de prévention avant l'hiver (hermétisation, rangement du garde-manger, entretien du jardin). CTA vers la prestation dératisation."
   },
   {
